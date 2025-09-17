@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questionnaire</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+        .form-container {
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            max-width: 800px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        .form-container h1, .form-container h2 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+        }
+        .form-section {
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #ddd;
+        }
+        .form-section:last-child {
+            border-bottom: none;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            display: block;
+            font-weight: bold;
+            color: #555;
+            margin-bottom: 8px;
+            font-size: 1.1em;
+        }
+        .form-group input[type="text"],
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            box-sizing: border-box;
+            font-size: 1em;
+            transition: border-color 0.3s;
+        }
+        .form-group textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+        .form-group input[type="text"]:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #007BFF;
+        }
+        button {
+            width: 100%;
+            padding: 15px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 1.2em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h1>News Portal Questionnaire</h1>
+        <form id="questionnaire-form">
+
+            <div class="form-section">
+                <h2>Basic Identity</h2>
+                <div class="form-group">
+                    <label for="portalName">What is the name of the news portal?</label>
+                    <input type="text" id="portalName" name="portalName">
+                </div>
+                <div class="form-group">
+                    <label for="foundedDate">When was it founded?</label>
+                    <input type="text" id="foundedDate" name="foundedDate">
+                </div>
+                <div class="form-group">
+                    <label for="basedLocation">Where is it based (country/city)?</label>
+                    <input type="text" id="basedLocation" name="basedLocation">
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h2>Purpose & Mission</h2>
+                <div class="form-group">
+                    <label for="whyCreated">Why was the portal created?</label>
+                    <textarea id="whyCreated" name="whyCreated"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="mainMission">What is the main mission (e.g., accurate reporting, giving voice to the community, global news coverage)?</label>
+                    <textarea id="mainMission" name="mainMission"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="futureVision">What is the vision for the future?</label>
+                    <textarea id="futureVision" name="futureVision"></textarea>
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h2>Coverage Areas</h2>
+                <div class="form-group">
+                    <label for="newsFocus">What types of news does the portal focus on (politics, economy, sports, culture, international, etc.)?</label>
+                    <input type="text" id="newsFocus" name="newsFocus">
+                </div>
+                <div class="form-group">
+                    <label for="coverageFocus">Is it more local, regional, or global in focus?</label>
+                    <input type="text" id="coverageFocus" name="coverageFocus">
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h2>Editorial Values</h2>
+                <div class="form-group">
+                    <label for="principles">What principles does the portal follow (independence, accuracy, fairness, transparency, neutrality)?</label>
+                    <input type="text" id="principles" name="principles">
+                </div>
+                <div class="form-group">
+                    <label for="factChecking">Do they have a fact-checking or correction policy?</label>
+                    <input type="text" id="factChecking" name="factChecking">
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h2>Audience</h2>
+                <div class="form-group">
+                    <label for="mainAudience">Who is the main audience (local community, international readers, business professionals, young readers, etc.)?</label>
+                    <input type="text" id="mainAudience" name="mainAudience">
+                </div>
+                <div class="form-group">
+                    <label for="serveBetter">How does the portal serve them better than others?</label>
+                    <textarea id="serveBetter" name="serveBetter"></textarea>
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h2>History & Achievements</h2>
+                <div class="form-group">
+                    <label for="milestones">Any key milestones, awards, or recognitions?</label>
+                    <textarea id="milestones" name="milestones"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="landmarkStories">Has the portal covered any landmark stories or gained international mentions?</label>
+                    <textarea id="landmarkStories" name="landmarkStories"></textarea>
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h2>The Team</h2>
+                <div class="form-group">
+                    <label for="teamHighlight">Do they want to highlight the editorial board/journalists? Or keep it general?</label>
+                    <input type="text" id="teamHighlight" name="teamHighlight">
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h2>Digital Presence</h2>
+                <div class="form-group">
+                    <label for="digitalPlatforms">Do they operate only the website, or also have mobile apps, newsletters, and social media?</label>
+                    <input type="text" id="digitalPlatforms" name="digitalPlatforms">
+                </div>
+                <div class="form-group">
+                    <label for="multipleLanguages">Do they publish in multiple languages?</label>
+                    <input type="text" id="multipleLanguages" name="multipleLanguages">
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h2>Future Goals</h2>
+                <div class="form-group">
+                    <label for="upcomingInitiatives">Any upcoming initiatives (expansion, technology integration, more languages, podcasts, etc.)?</label>
+                    <textarea id="upcomingInitiatives" name="upcomingInitiatives"></textarea>
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h2>Contact & Engagement</h2>
+                <div class="form-group">
+                    <label for="contactInfo">Do they want to include ways for readers to contact (editorial contact, feedback form, social links)?</label>
+                    <textarea id="contactInfo" name="contactInfo"></textarea>
+                </div>
+            </div>
+            
+            <button type="submit">Download Responses</button>
+        </form>
+    </div>
+
+    <script>
+        document.getElementById('questionnaire-form').addEventListener('submit', function(event) {
+            event.preventDefault(); 
+
+            let output = "News Portal Questionnaire Responses\n\n";
+
+            // Loop through all form elements and add their values to the output string
+            const formElements = this.elements;
+            for (let i = 0; i < formElements.length; i++) {
+                const element = formElements[i];
+                if (element.tagName === 'INPUT' || element.tagName === 'TEXTAREA') {
+                    const label = document.querySelector(`label[for="${element.id}"]`);
+                    const question = label ? label.textContent.trim() : element.name;
+                    output += `----------------------------------------\n`;
+                    output += `${question}\n`;
+                    output += `Response: ${element.value}\n\n`;
+                }
+            }
+
+            const blob = new Blob([output], { type: 'text/plain;charset=utf-8' });
+            const link = document.createElement('a');
+            link.href = URL.createObjectURL(blob);
+            link.download = 'news_portal_questionnaire_responses.txt'; 
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+
+            alert('Your responses have been downloaded!');
+        });
+    </script>
+</body>
+</html>
